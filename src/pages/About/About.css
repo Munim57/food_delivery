@@ -1,0 +1,138 @@
+.about-container {
+    padding: 0;
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Hero Banner */
+.about-hero {
+    background-color: #FF4C24;
+    color: white;
+    padding: 50px 10%;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about-hero h2 {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.about-breadcrumb {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* About Content Section */
+.about-content-section {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 50px;
+    margin-bottom: 80px;
+    padding: 0 20px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.about-text p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.about-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-item h4 {
+    font-size: 32px;
+    color: #FF4C24;
+    margin-bottom: 5px;
+}
+
+.stat-item p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+}
+
+.about-image {
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Features Features */
+.about-features {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.feature-card {
+    flex: 1;
+    background: #f9f9f9;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #f0f0f0;
+}
+
+.feature-card img {
+    width: 40px;
+    margin-bottom: 15px;
+    opacity: 0.6;
+}
+
+.feature-card h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.feature-card p {
+    font-size: 12px;
+    color: #888;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .about-content-section {
+        flex-direction: column;
+    }
+
+    .about-features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
